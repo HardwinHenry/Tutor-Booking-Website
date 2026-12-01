@@ -8,6 +8,7 @@ const ALLOWED_RECOMMENDATION_KEYS = new Set([
   'page',
   'limit',
   'minScore',
+  'minRating',
   'categoryId',
   'subjectId',
   'mode',
@@ -97,6 +98,17 @@ const validateRecommendationRequest = (req, res, next) => {
       errors.push({
         field: 'minScore',
         message: 'Điểm sàn gợi ý (minScore) phải là số từ 0 đến 100',
+      });
+    }
+  }
+
+  // Validate minRating
+  if (source.minRating !== undefined && source.minRating !== '') {
+    const minRatingNum = Number(source.minRating);
+    if (isNaN(minRatingNum) || minRatingNum < 0 || minRatingNum > 5) {
+      errors.push({
+        field: 'minRating',
+        message: 'Đánh giá tối thiểu (minRating) phải là số từ 0 đến 5',
       });
     }
   }

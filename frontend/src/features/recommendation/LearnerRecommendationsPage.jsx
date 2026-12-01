@@ -88,6 +88,7 @@ export function LearnerRecommendationsPage() {
   // Additional filters supported by recommendation.validator.js
   const [mode, setMode] = useState('');
   const [minScore, setMinScore] = useState('30');
+  const [minRating, setMinRating] = useState('');
   const [strictBudget, setStrictBudget] = useState(false);
   const [page, setPage] = useState(1);
   const [modes, setModes] = useState([]);
@@ -107,6 +108,7 @@ export function LearnerRecommendationsPage() {
       const data = await recommendationService.getTutorRecommendations({
         mode: mode || undefined,
         minScore: minScore !== '' ? Number(minScore) : undefined,
+        minRating: minRating !== '' ? Number(minRating) : undefined,
         strictBudget: strictBudget || undefined,
         page,
         limit: 9,
@@ -123,7 +125,7 @@ export function LearnerRecommendationsPage() {
     } finally {
       setIsLoading(false);
     }
-  }, [mode, minScore, strictBudget, page]);
+  }, [mode, minScore, minRating, strictBudget, page]);
 
   useEffect(() => {
     fetchRecommendations();
@@ -156,7 +158,7 @@ export function LearnerRecommendationsPage() {
 
       {/* Soft Filters */}
       <Card className="p-4">
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 items-end">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 items-end">
           <Select
             label="Lọc theo hình thức học"
             value={mode}
@@ -181,6 +183,22 @@ export function LearnerRecommendationsPage() {
               { value: '30', label: 'Từ 30% trở lên (Mặc định)' },
               { value: '50', label: 'Từ 50% trở lên' },
               { value: '70', label: 'Từ 70% trở lên (Rất phù hợp)' },
+            ]}
+          />
+
+          <Select
+            label="Đánh giá gia sư tối thiểu"
+            value={minRating}
+            onChange={(e) => {
+              setMinRating(e.target.value);
+              setPage(1);
+            }}
+            placeholder="Mọi mức đánh giá"
+            options={[
+              { value: '4.5', label: 'Từ 4.5 ★ trở lên' },
+              { value: '4', label: 'Từ 4.0 ★ trở lên' },
+              { value: '3.5', label: 'Từ 3.5 ★ trở lên' },
+              { value: '3', label: 'Từ 3.0 ★ trở lên' },
             ]}
           />
 
@@ -229,6 +247,7 @@ export function LearnerRecommendationsPage() {
                 onClick={() => {
                   setMode('');
                   setMinScore('0');
+                  setMinRating('');
                   setStrictBudget(false);
                   setPage(1);
                 }}
