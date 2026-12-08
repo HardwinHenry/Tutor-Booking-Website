@@ -612,6 +612,19 @@ const isEligibleCandidate = (learner, tutor, options = {}) => {
     }
   }
 
+  // 7. Minimum rating filter (if requested)
+  if (options.minRating !== undefined && options.minRating !== null && options.minRating !== '') {
+    const minRatingNum = Number(options.minRating);
+    const avgRating = tutor.ratingSummary?.averageRating;
+    const reviewCount = tutor.ratingSummary?.reviewCount || 0;
+    if (
+      minRatingNum > 0 &&
+      (reviewCount === 0 || avgRating === null || avgRating === undefined || avgRating < minRatingNum)
+    ) {
+      return false;
+    }
+  }
+
   return true;
 };
 
