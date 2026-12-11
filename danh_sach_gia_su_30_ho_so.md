@@ -1,4 +1,4 @@
-# Danh sách dữ liệu mẫu gia sư (20 hồ sơ)
+# Danh sách dữ liệu mẫu gia sư (30 hồ sơ)
 
 > **Lưu ý:** Toàn bộ hồ sơ dưới đây là dữ liệu giả lập để kiểm thử hệ
 > thống gia sư -- học viên. Tên, email và thông tin cá nhân không đại
@@ -7,7 +7,7 @@
 
 ## 1. Tổng quan
 
--   **Số lượng:** 20 gia sư
+-   **Số lượng:** 30 gia sư
 -   **Định dạng:** Markdown
 -   **Mục đích:** Seed data / kiểm thử chức năng tìm kiếm, lọc gia sư,
     xem hồ sơ, đánh giá và đặt lịch.
@@ -432,3 +432,187 @@ các trường gợi ý sau:
 trong bộ dữ liệu này chỉ là dữ liệu demo. Nếu hệ thống có chức năng đánh
 giá, nên lưu điểm trung bình và số lượt đánh giá từ collection riêng,
 không xem điểm mẫu là đánh giá thật.
+
+
+## 5. Bổ sung 10 gia sư mới (TUT021--TUT030)
+
+> Các hồ sơ TUT021--TUT030 là dữ liệu giả lập, được bổ sung theo cùng cấu trúc với 20 hồ sơ phía trên. Tỷ lệ phù hợp là **điểm minh họa để kiểm thử giao diện gợi ý**, không phải thuộc tính cố định của gia sư. Trong hệ thống thực tế, tỷ lệ này nên được tính lại theo yêu cầu của từng học viên.
+
+### 5.1. Danh sách tổng hợp 10 gia sư mới
+
+| ID | Họ và tên | Môn học | Trình độ nhận dạy | Kinh nghiệm | Học phí (VNĐ/giờ) | Hình thức | Khu vực | Đánh giá mẫu | Tỷ lệ phù hợp mẫu |
+|---|---|---|---|---:|---:|---|---|---:|---:|
+| TUT021 | Nguyễn Minh Châu | Toán | Lớp 6--12 | 5 năm | 160.000 | Online, trực tiếp | Ninh Kiều, Cần Thơ | 4.9 | 98% |
+| TUT022 | Phạm Quốc Khánh | Tiếng Anh | Lớp 6--12, giao tiếp | 4 năm | 180.000 | Online | Online toàn quốc | 4.8 | 93% |
+| TUT023 | Trần Ngọc Bích | Vật lý | Lớp 8--12 | 3 năm | 150.000 | Online, trực tiếp | Cái Răng, Cần Thơ | 4.8 | 87% |
+| TUT024 | Lê Hoàng Phúc | Hóa học | Lớp 8--12 | 2 năm | 140.000 | Online | Online toàn quốc | 4.7 | 81% |
+| TUT025 | Đặng Thùy Dương | Ngữ văn | Lớp 6--12 | 4 năm | 170.000 | Online, trực tiếp | Bình Thủy, Cần Thơ | 4.9 | 75% |
+| TUT026 | Võ Thành Long | Tin học | Tin học cơ bản, Python | 2 năm | 190.000 | Online | Online toàn quốc | 4.7 | 69% |
+| TUT027 | Huỳnh Gia Hân | Tiếng Anh thiếu nhi | Mầm non--tiểu học | 2 năm | 130.000 | Trực tiếp | Ninh Kiều, Cần Thơ | 4.8 | 62% |
+| TUT028 | Bùi Nhật Minh | Toán tư duy | Tiểu học--lớp 9 | 1 năm | 100.000 | Online, trực tiếp | Ô Môn, Cần Thơ | 4.6 | 55% |
+| TUT029 | Mai Thanh Trúc | Sinh học | Lớp 8--12 | 3 năm | 155.000 | Online | Online toàn quốc | 4.7 | 43% |
+| TUT030 | Đỗ Anh Khoa | Lịch sử | Lớp 6--12 | 1 năm | 110.000 | Online | Online toàn quốc | 4.6 | 32% |
+
+### 5.2. Hồ sơ chi tiết
+
+#### TUT021 -- Nguyễn Minh Châu
+
+- **Môn học:** Toán
+- **Trình độ nhận dạy:** Lớp 6--12
+- **Học vấn:** Cử nhân Sư phạm Toán
+- **Kinh nghiệm:** 5 năm
+- **Học phí:** 160.000 VNĐ/giờ
+- **Hình thức:** Online, trực tiếp
+- **Khu vực:** Ninh Kiều, Cần Thơ
+- **Lịch có thể dạy:** Tối thứ 2, 4, 6; sáng Chủ nhật
+- **Giới thiệu:** Xây dựng lộ trình học theo năng lực, củng cố kiến thức nền tảng và hướng dẫn giải bài tập từ cơ bản đến nâng cao.
+- **Email mẫu:** tutor021@example.test
+- **Trạng thái:** approved
+- **Tỷ lệ phù hợp minh họa:** 98%
+
+#### TUT022 -- Phạm Quốc Khánh
+
+- **Môn học:** Tiếng Anh
+- **Trình độ nhận dạy:** Lớp 6--12, tiếng Anh giao tiếp
+- **Học vấn:** Cử nhân Ngôn ngữ Anh
+- **Kinh nghiệm:** 4 năm
+- **Học phí:** 180.000 VNĐ/giờ
+- **Hình thức:** Online
+- **Khu vực:** Online toàn quốc
+- **Lịch có thể dạy:** Tối thứ 2, 3, 5; chiều thứ 7
+- **Giới thiệu:** Tập trung phát triển vốn từ vựng, ngữ pháp và phản xạ giao tiếp thông qua tình huống thực tế.
+- **Email mẫu:** tutor022@example.test
+- **Trạng thái:** approved
+- **Tỷ lệ phù hợp minh họa:** 93%
+
+#### TUT023 -- Trần Ngọc Bích
+
+- **Môn học:** Vật lý
+- **Trình độ nhận dạy:** Lớp 8--12
+- **Học vấn:** Cử nhân Sư phạm Vật lý
+- **Kinh nghiệm:** 3 năm
+- **Học phí:** 150.000 VNĐ/giờ
+- **Hình thức:** Online, trực tiếp
+- **Khu vực:** Cái Răng, Cần Thơ
+- **Lịch có thể dạy:** Tối thứ 3, 5, 7
+- **Giới thiệu:** Giúp học viên hiểu bản chất hiện tượng, ghi nhớ công thức và vận dụng kiến thức vào bài tập.
+- **Email mẫu:** tutor023@example.test
+- **Trạng thái:** approved
+- **Tỷ lệ phù hợp minh họa:** 87%
+
+#### TUT024 -- Lê Hoàng Phúc
+
+- **Môn học:** Hóa học
+- **Trình độ nhận dạy:** Lớp 8--12
+- **Học vấn:** Cử nhân Hóa học
+- **Kinh nghiệm:** 2 năm
+- **Học phí:** 140.000 VNĐ/giờ
+- **Hình thức:** Online
+- **Khu vực:** Online toàn quốc
+- **Lịch có thể dạy:** Tối thứ 2, 4, 6
+- **Giới thiệu:** Hệ thống hóa lý thuyết theo từng chuyên đề, hướng dẫn giải bài tập và nhận biết các dạng phản ứng hóa học.
+- **Email mẫu:** tutor024@example.test
+- **Trạng thái:** approved
+- **Tỷ lệ phù hợp minh họa:** 81%
+
+#### TUT025 -- Đặng Thùy Dương
+
+- **Môn học:** Ngữ văn
+- **Trình độ nhận dạy:** Lớp 6--12
+- **Học vấn:** Cử nhân Sư phạm Ngữ văn
+- **Kinh nghiệm:** 4 năm
+- **Học phí:** 170.000 VNĐ/giờ
+- **Hình thức:** Online, trực tiếp
+- **Khu vực:** Bình Thủy, Cần Thơ
+- **Lịch có thể dạy:** Chiều thứ 2, 4, 6; sáng Chủ nhật
+- **Giới thiệu:** Rèn kỹ năng đọc hiểu, phân tích tác phẩm, lập dàn ý và viết bài nghị luận rõ ràng.
+- **Email mẫu:** tutor025@example.test
+- **Trạng thái:** approved
+- **Tỷ lệ phù hợp minh họa:** 75%
+
+#### TUT026 -- Võ Thành Long
+
+- **Môn học:** Tin học
+- **Trình độ nhận dạy:** Tin học cơ bản, lập trình Python
+- **Học vấn:** Cử nhân Công nghệ thông tin
+- **Kinh nghiệm:** 2 năm
+- **Học phí:** 190.000 VNĐ/giờ
+- **Hình thức:** Online
+- **Khu vực:** Online toàn quốc
+- **Lịch có thể dạy:** Tối thứ 3, 5, 7
+- **Giới thiệu:** Hướng dẫn tư duy lập trình, cú pháp Python và thực hành qua các bài tập nhỏ.
+- **Email mẫu:** tutor026@example.test
+- **Trạng thái:** approved
+- **Tỷ lệ phù hợp minh họa:** 69%
+
+#### TUT027 -- Huỳnh Gia Hân
+
+- **Môn học:** Tiếng Anh thiếu nhi
+- **Trình độ nhận dạy:** Mầm non--tiểu học
+- **Học vấn:** Sinh viên năm cuối ngành Sư phạm Tiếng Anh
+- **Kinh nghiệm:** 2 năm
+- **Học phí:** 130.000 VNĐ/giờ
+- **Hình thức:** Trực tiếp
+- **Khu vực:** Ninh Kiều, Cần Thơ
+- **Lịch có thể dạy:** Chiều thứ 2, 4, 6
+- **Giới thiệu:** Sử dụng hình ảnh, trò chơi và hoạt động tương tác để giúp trẻ làm quen với từ vựng và mẫu câu tiếng Anh.
+- **Email mẫu:** tutor027@example.test
+- **Trạng thái:** approved
+- **Tỷ lệ phù hợp minh họa:** 62%
+
+#### TUT028 -- Bùi Nhật Minh
+
+- **Môn học:** Toán tư duy
+- **Trình độ nhận dạy:** Tiểu học--lớp 9
+- **Học vấn:** Sinh viên năm 3 ngành Toán học
+- **Kinh nghiệm:** 1 năm
+- **Học phí:** 100.000 VNĐ/giờ
+- **Hình thức:** Online, trực tiếp
+- **Khu vực:** Ô Môn, Cần Thơ
+- **Lịch có thể dạy:** Tối thứ 3, 5; sáng Chủ nhật
+- **Giới thiệu:** Rèn tư duy logic, khả năng phân tích và giải quyết vấn đề qua bài tập thực hành.
+- **Email mẫu:** tutor028@example.test
+- **Trạng thái:** approved
+- **Tỷ lệ phù hợp minh họa:** 55%
+
+#### TUT029 -- Mai Thanh Trúc
+
+- **Môn học:** Sinh học
+- **Trình độ nhận dạy:** Lớp 8--12
+- **Học vấn:** Cử nhân Sinh học
+- **Kinh nghiệm:** 3 năm
+- **Học phí:** 155.000 VNĐ/giờ
+- **Hình thức:** Online
+- **Khu vực:** Online toàn quốc
+- **Lịch có thể dạy:** Tối thứ 2, 4, 7
+- **Giới thiệu:** Kết hợp sơ đồ tư duy, hình ảnh minh họa và câu hỏi ôn tập để giúp học viên hệ thống kiến thức.
+- **Email mẫu:** tutor029@example.test
+- **Trạng thái:** approved
+- **Tỷ lệ phù hợp minh họa:** 43%
+
+#### TUT030 -- Đỗ Anh Khoa
+
+- **Môn học:** Lịch sử
+- **Trình độ nhận dạy:** Lớp 6--12
+- **Học vấn:** Sinh viên ngành Sư phạm Lịch sử
+- **Kinh nghiệm:** 1 năm
+- **Học phí:** 110.000 VNĐ/giờ
+- **Hình thức:** Online
+- **Khu vực:** Online toàn quốc
+- **Lịch có thể dạy:** Tối thứ 2, 5, 7
+- **Giới thiệu:** Hướng dẫn ghi nhớ sự kiện theo dòng thời gian, kết hợp sơ đồ và câu hỏi luyện tập.
+- **Email mẫu:** tutor030@example.test
+- **Trạng thái:** approved
+- **Tỷ lệ phù hợp minh họa:** 32%
+
+### 5.3. Lưu ý về tỷ lệ phù hợp
+
+Các tỷ lệ 98%, 93%, 87%, 81%, 75%, 69%, 62%, 55%, 43% và 32% được thêm để kiểm thử việc hiển thị và sắp xếp kết quả gợi ý. Không nên lưu các tỷ lệ này cố định vào hồ sơ gia sư. Khi học viên tìm kiếm, hệ thống nên tính điểm riêng dựa trên môn học, trình độ, ngân sách, lịch học, hình thức học và khu vực của học viên.
+
+## 6. Cập nhật số lượng dữ liệu
+
+- **Tổng số gia sư:** 30 hồ sơ (TUT001--TUT030).
+- **Hồ sơ ban đầu:** 20 gia sư (TUT001--TUT020).
+- **Hồ sơ bổ sung:** 10 gia sư (TUT021--TUT030).
+- **Email mẫu:** `tutor001@example.test` đến `tutor030@example.test`.
+- **Trạng thái hồ sơ mới:** `approved`.
