@@ -147,7 +147,7 @@ const NEW_TUTORS_DATA = [
       certType: 'bachelor-degree',
       verified: true,
     },
-    rating: 4.8,
+    rating: 3.9,
     introduction:
       'Giúp học viên hiểu bản chất hiện tượng, ghi nhớ công thức và vận dụng kiến thức vào bài tập. (TUT023 | Trình độ nhận dạy: Lớp 8–12 | Học vấn: Cử nhân Sư phạm Vật lý | Lịch dạy: Tối thứ 3, 5, 7)',
   },
@@ -264,7 +264,7 @@ const NEW_TUTORS_DATA = [
       certType: 'bachelor-degree',
       verified: true,
     },
-    rating: 4.7,
+    rating: 3.4,
     introduction:
       'Hướng dẫn tư duy lập trình, cú pháp Python và thực hành qua các bài tập nhỏ. (TUT026 | Trình độ nhận dạy: Tin học cơ bản, lập trình Python | Học vấn: Cử nhân Công nghệ thông tin | Lịch dạy: Tối thứ 3, 5, 7)',
   },
@@ -381,7 +381,7 @@ const NEW_TUTORS_DATA = [
       certType: 'bachelor-degree',
       verified: true,
     },
-    rating: 4.7,
+    rating: 3.2,
     introduction:
       'Kết hợp sơ đồ tư duy, hình ảnh minh họa và câu hỏi ôn tập để giúp học viên hệ thống kiến thức. (TUT029 | Trình độ nhận dạy: Lớp 8–12 | Học vấn: Cử nhân Sinh học | Lịch dạy: Tối thứ 2, 4, 7)',
   },
@@ -420,10 +420,20 @@ const NEW_TUTORS_DATA = [
       certType: 'other-cert',
       verified: false,
     },
-    rating: 4.6,
+    rating: 2.8,
     introduction:
       'Hướng dẫn ghi nhớ sự kiện theo dòng thời gian, kết hợp sơ đồ và câu hỏi luyện tập. (TUT030 | Trình độ nhận dạy: Lớp 6–12 | Học vấn: Sinh viên ngành Sư phạm Lịch sử | Lịch dạy: Tối thứ 2, 5, 7)',
   },
+];
+
+/**
+ * Updated test ratings for TUT001-TUT020 profiles from danh_sach_gia_su_30_ho_so.md (Section 7)
+ */
+const INITIAL_TUTOR_RATING_UPDATES = [
+  { code: 'TUT005', email: 'tutor005@example.test', rating: 3.8 },
+  { code: 'TUT008', email: 'tutor008@example.test', rating: 3.5 },
+  { code: 'TUT012', email: 'tutor012@example.test', rating: 3.7 },
+  { code: 'TUT017', email: 'tutor017@example.test', rating: 3.6 },
 ];
 
 /**
@@ -585,6 +595,37 @@ const seedNewTutors = async () => {
   return results;
 };
 
+/**
+ * Sync updated test ratings for existing TUT001-TUT020 profiles
+ */
+const syncExistingTutorRatings = async () => {
+  const results = [];
+
+  for (const item of INITIAL_TUTOR_RATING_UPDATES) {
+    const user = await User.findOne({ email: item.email }).select('_id name').lean();
+    if (!user) {
+      results.push({ code: item.code, email: item.email, status: 'user_not_found' });
+      continue;
+    }
+
+    const updated = await TutorProfile.findOneAndUpdate(
+      { userId: user._id },
+      { $set: { 'ratingSummary.averageRating': item.rating } },
+      { returnDocument: 'after' }
+    ).lean();
+
+    results.push({
+      code: item.code,
+      name: user.name,
+      email: item.email,
+      rating: item.rating,
+      status: updated ? 'updated' : 'profile_not_found',
+    });
+  }
+
+  return results;
+};
+
 if (require.main === module) {
   (async () => {
     try {
@@ -595,6 +636,11 @@ if (require.main === module) {
         console.log(
           `  - ${r.code} (${r.email}): ${r.name} [user: ${r.userAction}, profile: ${r.profileAction}]`
         );
+      }
+      const ratingResults = await syncExistingTutorRatings();
+      console.log(`[Seed] Synced ratings for ${ratingResults.length} existing tutors:`);
+      for (const r of ratingResults) {
+        console.log(`  - ${r.code} (${r.email}): rating=${r.rating} [${r.status}]`);
       }
       await disconnectDB();
       process.exit(0);
@@ -608,5 +654,7 @@ if (require.main === module) {
 
 module.exports = {
   NEW_TUTORS_DATA,
+  INITIAL_TUTOR_RATING_UPDATES,
   seedNewTutors,
+  syncExistingTutorRatings,
 };
