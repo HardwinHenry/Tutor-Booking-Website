@@ -36,7 +36,7 @@
            Huy                                                trực tiếp Thủy,    
                                                                         Cần Thơ  
 
-  TUT005   Võ Ngọc  Ngữ văn Lớp 6--12       3 năm     150.000 Online    Ô Môn,         4.7
+  TUT005   Võ Ngọc  Ngữ văn Lớp 6--12       3 năm     150.000 Online    Ô Môn,         3.8
            Hà                                                           Cần Thơ  
 
   TUT006   Đặng     Toán    Lớp 10--12,     6 năm     220.000 Online,   Ninh           5.0
@@ -48,7 +48,7 @@
            Linh     giao                                                quốc     
                     tiếp                                                         
 
-  TUT008   Phan Đức Tin học Tin học cơ      3 năm     190.000 Online    Online         4.9
+  TUT008   Phan Đức Tin học Tin học cơ      3 năm     190.000 Online    Online         3.5
            Thịnh            bản, lập                                    toàn     
                             trình                                       quốc     
                             Python                                               
@@ -65,7 +65,7 @@
            Mỹ Duyên         học--lớp 8                                  Thủy,    
                                                                         Cần Thơ  
 
-  TUT012   Lý Hoài  Hóa học Lớp 10--12      3 năm     170.000 Online    Online         4.8
+  TUT012   Lý Hoài  Hóa học Lớp 10--12      3 năm     170.000 Online    Online         3.7
            Phong                                                        toàn     
                                                                         quốc     
 
@@ -86,7 +86,7 @@
            Kiệt     trình   Python, C++                                 toàn     
                             cơ bản                                      quốc     
 
-  TUT017   Dương    Lịch sử Lớp 6--12       2 năm     125.000 Online    Online         4.7
+  TUT017   Dương    Lịch sử Lớp 6--12       2 năm     125.000 Online    Online         3.6
            Ngọc                                                         toàn     
            Diệp                                                         quốc     
 
@@ -179,6 +179,7 @@
     rõ ràng, có lập luận.
 -   **Email mẫu:** tutor005@example.test
 -   **Trạng thái:** approved
+- **Tỷ lệ phù hợp minh họa:** 42%
 
 ### TUT006 -- Đặng Nhật Nam
 
@@ -224,6 +225,7 @@
     bắt đầu học lập trình.
 -   **Email mẫu:** tutor008@example.test
 -   **Trạng thái:** approved
+- **Tỷ lệ phù hợp minh họa:** 35%
 
 ### TUT009 -- Huỳnh Thảo My
 
@@ -284,6 +286,7 @@
     tập từ cơ bản đến nâng cao.
 -   **Email mẫu:** tutor012@example.test
 -   **Trạng thái:** approved
+- **Tỷ lệ phù hợp minh họa:** 28%
 
 ### TUT013 -- Mai Phương Thảo
 
@@ -359,6 +362,7 @@
     lịch sử để tăng khả năng ghi nhớ.
 -   **Email mẫu:** tutor017@example.test
 -   **Trạng thái:** approved
+- **Tỷ lệ phù hợp minh họa:** 45%
 
 ### TUT018 -- Nguyễn Khắc Duy
 
@@ -444,14 +448,14 @@ không xem điểm mẫu là đánh giá thật.
 |---|---|---|---|---:|---:|---|---|---:|---:|
 | TUT021 | Nguyễn Minh Châu | Toán | Lớp 6--12 | 5 năm | 160.000 | Online, trực tiếp | Ninh Kiều, Cần Thơ | 4.9 | 98% |
 | TUT022 | Phạm Quốc Khánh | Tiếng Anh | Lớp 6--12, giao tiếp | 4 năm | 180.000 | Online | Online toàn quốc | 4.8 | 93% |
-| TUT023 | Trần Ngọc Bích | Vật lý | Lớp 8--12 | 3 năm | 150.000 | Online, trực tiếp | Cái Răng, Cần Thơ | 4.8 | 87% |
+| TUT023 | Trần Ngọc Bích | Vật lý | Lớp 8--12 | 3 năm | 150.000 | Online, trực tiếp | Cái Răng, Cần Thơ | 3.9 | 38% |
 | TUT024 | Lê Hoàng Phúc | Hóa học | Lớp 8--12 | 2 năm | 140.000 | Online | Online toàn quốc | 4.7 | 81% |
 | TUT025 | Đặng Thùy Dương | Ngữ văn | Lớp 6--12 | 4 năm | 170.000 | Online, trực tiếp | Bình Thủy, Cần Thơ | 4.9 | 75% |
-| TUT026 | Võ Thành Long | Tin học | Tin học cơ bản, Python | 2 năm | 190.000 | Online | Online toàn quốc | 4.7 | 69% |
+| TUT026 | Võ Thành Long | Tin học | Tin học cơ bản, Python | 2 năm | 190.000 | Online | Online toàn quốc | 3.4 | 32% |
 | TUT027 | Huỳnh Gia Hân | Tiếng Anh thiếu nhi | Mầm non--tiểu học | 2 năm | 130.000 | Trực tiếp | Ninh Kiều, Cần Thơ | 4.8 | 62% |
 | TUT028 | Bùi Nhật Minh | Toán tư duy | Tiểu học--lớp 9 | 1 năm | 100.000 | Online, trực tiếp | Ô Môn, Cần Thơ | 4.6 | 55% |
-| TUT029 | Mai Thanh Trúc | Sinh học | Lớp 8--12 | 3 năm | 155.000 | Online | Online toàn quốc | 4.7 | 43% |
-| TUT030 | Đỗ Anh Khoa | Lịch sử | Lớp 6--12 | 1 năm | 110.000 | Online | Online toàn quốc | 4.6 | 32% |
+| TUT029 | Mai Thanh Trúc | Sinh học | Lớp 8--12 | 3 năm | 155.000 | Online | Online toàn quốc | 3.2 | 43% |
+| TUT030 | Đỗ Anh Khoa | Lịch sử | Lớp 6--12 | 1 năm | 110.000 | Online | Online toàn quốc | 2.8 | 25% |
 
 ### 5.2. Hồ sơ chi tiết
 
@@ -498,7 +502,7 @@ không xem điểm mẫu là đánh giá thật.
 - **Giới thiệu:** Giúp học viên hiểu bản chất hiện tượng, ghi nhớ công thức và vận dụng kiến thức vào bài tập.
 - **Email mẫu:** tutor023@example.test
 - **Trạng thái:** approved
-- **Tỷ lệ phù hợp minh họa:** 87%
+- **Tỷ lệ phù hợp minh họa:** 38%
 
 #### TUT024 -- Lê Hoàng Phúc
 
@@ -543,7 +547,7 @@ không xem điểm mẫu là đánh giá thật.
 - **Giới thiệu:** Hướng dẫn tư duy lập trình, cú pháp Python và thực hành qua các bài tập nhỏ.
 - **Email mẫu:** tutor026@example.test
 - **Trạng thái:** approved
-- **Tỷ lệ phù hợp minh họa:** 69%
+- **Tỷ lệ phù hợp minh họa:** 32%
 
 #### TUT027 -- Huỳnh Gia Hân
 
@@ -603,11 +607,11 @@ không xem điểm mẫu là đánh giá thật.
 - **Giới thiệu:** Hướng dẫn ghi nhớ sự kiện theo dòng thời gian, kết hợp sơ đồ và câu hỏi luyện tập.
 - **Email mẫu:** tutor030@example.test
 - **Trạng thái:** approved
-- **Tỷ lệ phù hợp minh họa:** 32%
+- **Tỷ lệ phù hợp minh họa:** 25%
 
 ### 5.3. Lưu ý về tỷ lệ phù hợp
 
-Các tỷ lệ 98%, 93%, 87%, 81%, 75%, 69%, 62%, 55%, 43% và 32% được thêm để kiểm thử việc hiển thị và sắp xếp kết quả gợi ý. Không nên lưu các tỷ lệ này cố định vào hồ sơ gia sư. Khi học viên tìm kiếm, hệ thống nên tính điểm riêng dựa trên môn học, trình độ, ngân sách, lịch học, hình thức học và khu vực của học viên.
+Các tỷ lệ 98%, 93%, 38%, 81%, 75%, 32%, 62%, 55%, 43% và 25% được thêm để kiểm thử việc hiển thị và sắp xếp kết quả gợi ý. Không nên lưu các tỷ lệ này cố định vào hồ sơ gia sư. Khi học viên tìm kiếm, hệ thống nên tính điểm riêng dựa trên môn học, trình độ, ngân sách, lịch học, hình thức học và khu vực của học viên.
 
 ## 6. Cập nhật số lượng dữ liệu
 
@@ -616,3 +620,20 @@ Các tỷ lệ 98%, 93%, 87%, 81%, 75%, 69%, 62%, 55%, 43% và 32% được thê
 - **Hồ sơ bổ sung:** 10 gia sư (TUT021--TUT030).
 - **Email mẫu:** `tutor001@example.test` đến `tutor030@example.test`.
 - **Trạng thái hồ sơ mới:** `approved`.
+
+## 7. Ghi chú cập nhật dữ liệu kiểm thử
+
+Đã điều chỉnh 8 hồ sơ để tạo các trường hợp có tỷ lệ phù hợp dưới 50% và đánh giá dưới 4 sao:
+
+| ID | Đánh giá mới | Tỷ lệ phù hợp minh họa |
+|---|---:|---:|
+| TUT005 | 3.8 sao | 42% |
+| TUT008 | 3.5 sao | 35% |
+| TUT012 | 3.7 sao | 28% |
+| TUT017 | 3.6 sao | 45% |
+| TUT023 | 3.9 sao | 38% |
+| TUT026 | 3.4 sao | 32% |
+| TUT029 | 3.2 sao | 43% |
+| TUT030 | 2.8 sao | 25% |
+
+**Lưu ý:** Đây là dữ liệu giả lập phục vụ kiểm thử. Tỷ lệ phù hợp minh họa không phải thuộc tính cố định của gia sư và trong hệ thống thực tế cần được tính theo yêu cầu của từng học viên.
